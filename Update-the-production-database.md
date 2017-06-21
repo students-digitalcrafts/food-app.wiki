@@ -1,4 +1,5 @@
 Update Heroku Production database
+
 0. Login to Heroku project and BACKUP THE DATABASE
 1. Connect to the Dev database: - ssh name@45.76.233.87 -L yourport:localhost:5432
 2. Export Dev database: pg_dump -Fc --no-acl --no-owner -h localhost -U postgres -p yourport fooddev > fooddev.sql
